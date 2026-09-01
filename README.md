@@ -13,7 +13,7 @@ A Telegram bot that aggregates gambling conversion messages from multiple source
 1. Clone the repository:
 ```bash
 git clone <repository-url>
-cd aiogram-channel_messages_aggregator
+cd aiogram-gambling_conversions_aggregator
 ```
 
 2. Create environment file:
@@ -28,7 +28,7 @@ nano .env
 
 4. Start the bot:
 ```bash
-docker-compose up -d
+docker compose up -d
 ```
 
 ### Configuration
@@ -43,16 +43,16 @@ Edit the `.env` file with your values:
 
 ```bash
 # Start bot
-docker-compose up -d
+docker compose up -d
 
 # View logs
-docker-compose logs -f
+docker compose logs -f
 
 # Stop bot
-docker-compose down
+docker compose down
 
 # Rebuild and restart
-docker-compose up --build -d
+docker compose up --build -d
 ```
 
 ### Getting Channel IDs
